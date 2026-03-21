@@ -9,41 +9,41 @@ const [index, setIndex] =useState(1);
 
 function nextBtn(){
 
-setIndex((index)=> index+1);
+
 console.log(index);
   if(index===1){
-    setImg('doggy.jpg');
+    setImg('doggy2.jpg');
     setIndex(2);
   }
   
   else if(index===2){
-    setImg('doggy2.jpg');
+    setImg('doggy3.jpg');
     setIndex(3);
   }
 
    else if(index===3){
-    setImg('doggy3.jpg');
+    setImg('doggy.jpg');
     setIndex(1);
   }
  
 }
 
 function prevBtn(){
-  setIndex((index)=> index-1)
+ 
   console.log(index);
   if(index===3){
-    setImg('doggy3.jpg');
+    setImg('doggy2.jpg');
     setIndex(2);
   }
   
   else if(index===2){
-    setImg('doggy2.jpg');
+    setImg('doggy.jpg');
     setIndex(1);
   }
 
    else if(index===1){
-    setImg('doggy1.jpg')
-    setIndex(3);
+    setImg('doggy3.jpg')
+    setIndex(1);
   }
  
 }
@@ -60,8 +60,7 @@ function prevBtn(){
  <div className="relative w-[800px] h-[500px]">
 
   <div className="absolute"><img className="w-[800px] h-[500px]" src={img} alt="" /></div>
-  {/* <div className="absolute"><img className="w-[800px] h-[500px]"  src="doggy2.jpg" alt="" /></div>
-  <div className="absolute"><img className="w-[800px] h-[500px]"  src="doggy3.jpg" alt="" /></div> */}
+  
 
  </div>
 
